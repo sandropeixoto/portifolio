@@ -506,7 +506,7 @@
     "effectiveDescription": "UXI Research",
     "createdAt": "2026-06-09T13:50:20Z",
     "updatedAt": "2026-10-06T01:32:51Z",
-    "pushedAt": "2026-11-25T21:53:02Z",
+    "pushedAt": "2026-11-29T10:33:19Z",
     "category": "Aplicações Web & SaaS",
     "techStack": {
       "primaryLanguage": "TypeScript",
@@ -590,23 +590,23 @@
     "isPrivate": true,
     "isFork": false,
     "description": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
-    "readmeSummary": "O **Gestor de Pedidos (Fluxo Gestor)** é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de f...",
+    "readmeSummary": "Consulte a [documentação central do projeto](docs/README.md) para negócio, dados, arquitetura e migração. O **Gestor de Pedidos (Fluxo Gestor)** é uma solução enterprise completa para gestão operacional de vendas, aco...",
     "effectiveDescription": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
     "createdAt": "2026-08-04T16:30:41Z",
     "updatedAt": "2026-11-03T21:50:45Z",
-    "pushedAt": "2026-11-26T21:04:51Z",
+    "pushedAt": "2026-11-29T10:33:54Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
       "primaryLanguage": "PHP",
       "languages": [
         {
           "name": "PHP",
-          "size": 2434481,
+          "size": 2437422,
           "percentage": 90.4
         },
         {
           "name": "JavaScript",
-          "size": 213809,
+          "size": 214114,
           "percentage": 7.9
         },
         {
@@ -905,7 +905,7 @@
     "effectiveDescription": "Aplicação web para coleta, consolidação e revisão do Plano de Contratações Anual (PCA).",
     "createdAt": "2026-06-24T15:02:58Z",
     "updatedAt": "2026-11-06T23:56:52Z",
-    "pushedAt": "2026-10-27T13:40:24Z",
+    "pushedAt": "2026-11-29T15:42:43Z",
     "category": "Backends, APIs & Serviços",
     "techStack": {
       "primaryLanguage": "PHP",
@@ -1094,7 +1094,7 @@
     "effectiveDescription": "Este sistema foi desenvolvido para organizações que necessitam de uma solução modular, segura e integrada ao Portal GestorGov, com funcionalidades completas de gestão contratual, rastreamento de cronogramas de pagamento e controle de acesso baseado em papéis (RBAC).",
     "createdAt": "2026-03-16T14:51:08Z",
     "updatedAt": "2026-11-09T17:32:03Z",
-    "pushedAt": "2026-11-25T21:50:33Z",
+    "pushedAt": "2026-11-29T10:32:58Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
       "primaryLanguage": "JavaScript",
@@ -2250,7 +2250,7 @@
     "effectiveDescription": "Plataforma SaaS multi-tenant para gestão estratégica de campanhas eleitorais, bases de eleitores e inteligência territorial.",
     "createdAt": "2026-04-08T16:34:41Z",
     "updatedAt": "2026-11-06T23:56:44Z",
-    "pushedAt": "2026-11-25T21:49:01Z",
+    "pushedAt": "2026-11-29T10:33:23Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
       "primaryLanguage": "JavaScript",
@@ -3145,7 +3145,7 @@
     "effectiveDescription": "Pega Cota",
     "createdAt": "2026-07-03T13:42:23Z",
     "updatedAt": "2026-08-31T22:02:59Z",
-    "pushedAt": "2026-11-25T21:48:03Z",
+    "pushedAt": "2026-11-29T15:42:36Z",
     "category": "Aplicações Web & SaaS",
     "techStack": {
       "primaryLanguage": "TypeScript",
@@ -9019,7 +9019,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-11-28T20:19:07Z",
+    "pushedAt": "2026-11-29T07:41:29Z",
     "category": "Outros Projetos",
     "techStack": {
       "primaryLanguage": "HTML",
@@ -9151,7 +9151,7 @@
     "effectiveDescription": "Plataforma web no Cloudflare Workers para acompanhamento de grupos de trabalho (GTs), subgrupos, entregas e reuniões.",
     "createdAt": "2026-11-05T15:50:08Z",
     "updatedAt": "2026-11-12T16:11:14Z",
-    "pushedAt": "2026-11-25T21:48:37Z",
+    "pushedAt": "2026-11-29T15:49:04Z",
     "category": "Aplicações Web & SaaS",
     "techStack": {
       "primaryLanguage": "JavaScript",
