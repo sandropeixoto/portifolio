@@ -402,25 +402,25 @@
     "effectiveDescription": "Sistema automatizado de web scraping de anúncios da OLX com persistência MySQL/SQLite, alertas WhatsApp (UazAPI) e painel web.",
     "createdAt": "2026-05-21T11:32:22Z",
     "updatedAt": "2026-12-01T00:35:11Z",
-    "pushedAt": "2026-12-01T00:36:14Z",
+    "pushedAt": "2026-12-01T23:33:42Z",
     "category": "Comunicação, Automação & Bots",
     "techStack": {
       "primaryLanguage": "TypeScript",
       "languages": [
         {
           "name": "TypeScript",
-          "size": 572884,
-          "percentage": 66.2
+          "size": 705195,
+          "percentage": 70.7
         },
         {
           "name": "Python",
           "size": 288754,
-          "percentage": 33.4
+          "percentage": 28.9
         },
         {
           "name": "Batchfile",
           "size": 2231,
-          "percentage": 0.3
+          "percentage": 0.2
         },
         {
           "name": "HTML",
@@ -584,7 +584,7 @@
     "effectiveDescription": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
     "createdAt": "2026-08-04T16:30:41Z",
     "updatedAt": "2026-11-03T21:50:45Z",
-    "pushedAt": "2026-11-29T10:33:54Z",
+    "pushedAt": "2026-12-01T23:00:42Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
       "primaryLanguage": "PHP",
@@ -4516,25 +4516,40 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-11-27T11:00:08Z",
+    "pushedAt": "2026-12-01T22:59:09Z",
     "category": "Mobile & Multiplataforma",
     "techStack": {
       "primaryLanguage": "Dart",
       "languages": [
         {
           "name": "Dart",
-          "size": 133637,
-          "percentage": 96.9
+          "size": 156824,
+          "percentage": 91.8
         },
         {
           "name": "HTML",
-          "size": 2768,
-          "percentage": 2
+          "size": 6762,
+          "percentage": 4
+        },
+        {
+          "name": "Swift",
+          "size": 5013,
+          "percentage": 2.9
         },
         {
           "name": "Nix",
           "size": 1543,
-          "percentage": 1.1
+          "percentage": 0.9
+        },
+        {
+          "name": "CSS",
+          "size": 527,
+          "percentage": 0.3
+        },
+        {
+          "name": "Kotlin",
+          "size": 122,
+          "percentage": 0.1
         }
       ],
       "frameworks": [
@@ -4561,13 +4576,19 @@
         "README.md",
         "SUGGESTIONS.md",
         "analysis_options.yaml",
+        "android",
         "assets",
         "docs",
         "firebase.json",
+        "firestore.indexes.json",
+        "firestore.rules",
+        "ios",
         "lib",
         "lista.txt",
         "pubspec.lock",
         "pubspec.yaml",
+        "test",
+        "tool",
         "uazapi-openapi-spec.yaml",
         "web"
       ]
@@ -9009,20 +9030,20 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-11-30T08:42:33Z",
+    "pushedAt": "2026-12-01T02:35:42Z",
     "category": "Outros Projetos",
     "techStack": {
       "primaryLanguage": "HTML",
       "languages": [
         {
           "name": "HTML",
-          "size": 235838,
-          "percentage": 76.9
+          "size": 237204,
+          "percentage": 77
         },
         {
           "name": "JavaScript",
           "size": 70916,
-          "percentage": 23.1
+          "percentage": 23
         }
       ],
       "frameworks": [],
