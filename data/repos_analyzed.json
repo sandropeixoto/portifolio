@@ -402,20 +402,20 @@
     "effectiveDescription": "Sistema automatizado de web scraping de anúncios da OLX com persistência MySQL/SQLite, alertas WhatsApp (UazAPI) e painel web.",
     "createdAt": "2026-05-21T11:32:22Z",
     "updatedAt": "2026-12-01T00:35:11Z",
-    "pushedAt": "2026-12-01T23:33:42Z",
+    "pushedAt": "2026-12-02T10:56:43Z",
     "category": "Comunicação, Automação & Bots",
     "techStack": {
       "primaryLanguage": "TypeScript",
       "languages": [
         {
           "name": "TypeScript",
-          "size": 705195,
-          "percentage": 70.7
+          "size": 829027,
+          "percentage": 73.5
         },
         {
           "name": "Python",
-          "size": 288754,
-          "percentage": 28.9
+          "size": 294997,
+          "percentage": 26.2
         },
         {
           "name": "Batchfile",
@@ -580,44 +580,39 @@
     "isPrivate": true,
     "isFork": false,
     "description": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
-    "readmeSummary": "Consulte a [documentação central do projeto](docs/README.md) para negócio, dados, arquitetura e migração. O **Gestor de Pedidos (Fluxo Gestor)** é uma solução enterprise completa para gestão operacional de vendas, aco...",
+    "readmeSummary": "Consulte a [documentação central do projeto](docs/README.md) para negócio, dados, arquitetura e governança. > **Nota de versão:** A aplicação principal roda em **Cloudflare Workers + D1 + R2 + Durable Objects** (`clou...",
     "effectiveDescription": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
     "createdAt": "2026-08-04T16:30:41Z",
-    "updatedAt": "2026-11-03T21:50:45Z",
-    "pushedAt": "2026-12-01T23:00:42Z",
+    "updatedAt": "2026-12-02T13:41:46Z",
+    "pushedAt": "2026-12-02T17:11:08Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
-      "primaryLanguage": "PHP",
+      "primaryLanguage": "HTML",
       "languages": [
         {
-          "name": "PHP",
-          "size": 2437422,
-          "percentage": 90.4
+          "name": "HTML",
+          "size": 1480051,
+          "percentage": 54.2
+        },
+        {
+          "name": "TypeScript",
+          "size": 975029,
+          "percentage": 35.7
         },
         {
           "name": "JavaScript",
-          "size": 214114,
-          "percentage": 7.9
+          "size": 223231,
+          "percentage": 8.2
+        },
+        {
+          "name": "CSS",
+          "size": 28829,
+          "percentage": 1.1
         },
         {
           "name": "Kotlin",
           "size": 21736,
           "percentage": 0.8
-        },
-        {
-          "name": "CSS",
-          "size": 20610,
-          "percentage": 0.8
-        },
-        {
-          "name": "Hack",
-          "size": 3159,
-          "percentage": 0.1
-        },
-        {
-          "name": "HTML",
-          "size": 121,
-          "percentage": 0
         }
       ],
       "frameworks": [],
@@ -629,31 +624,16 @@
       ],
       "keyDependencies": [],
       "rootFiles": [
-        ".context-cache",
         ".github",
         ".gitignore",
-        ".htaccess",
         "AGENTS.md",
-        "AUDITORIA_PREVENTIVA.md",
-        "AUDITORIA_PREVENTIVA_CODEX.md",
-        "AUDITORIA_TECNICA_2026-09-05.md",
         "CLAUDE.md",
         "DESIGN_SYSTEM.md",
         "GEMINI.md",
-        "PROJECT_STATE.md",
         "README.md",
-        "SUGGESTIONS.md",
-        "admin",
         "android-app",
-        "config",
-        "database",
+        "cloudflare",
         "docs",
-        "index.php",
-        "orcamento.php",
-        "pdv.php",
-        "public",
-        "setup.php",
-        "src",
         "uazapi-openapi-spec.yaml",
         "vendizap_cache_api.md"
       ]
@@ -2864,7 +2844,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-10-22T19:34:58Z",
+    "pushedAt": "2026-12-03T00:16:24Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
       "primaryLanguage": "JavaScript",
@@ -2872,12 +2852,12 @@
         {
           "name": "JavaScript",
           "size": 5734579,
-          "percentage": 95.7
+          "percentage": 94.8
         },
         {
           "name": "TypeScript",
-          "size": 70812,
-          "percentage": 1.2
+          "size": 124167,
+          "percentage": 2.1
         },
         {
           "name": "Handlebars",
@@ -2885,13 +2865,13 @@
           "percentage": 1.1
         },
         {
-          "name": "PLpgSQL",
-          "size": 43221,
-          "percentage": 0.7
+          "name": "CSS",
+          "size": 47895,
+          "percentage": 0.8
         },
         {
-          "name": "CSS",
-          "size": 40779,
+          "name": "PLpgSQL",
+          "size": 43221,
           "percentage": 0.7
         },
         {
@@ -2913,18 +2893,18 @@
       ],
       "tools": [],
       "keyDependencies": [
+        "@capacitor-firebase/authentication",
+        "@capacitor/android",
+        "@capacitor/app",
+        "@capacitor/browser",
+        "@capacitor/core",
+        "@capacitor/filesystem",
+        "@capacitor/ios",
+        "@capacitor/share",
+        "@capacitor/splash-screen",
+        "@capacitor/status-bar",
         "firebase",
-        "jspdf",
-        "lucide-react",
-        "react",
-        "react-dom",
-        "uuid",
-        "@typescript-eslint/eslint-plugin",
-        "@typescript-eslint/parser",
-        "@vitejs/plugin-react",
-        "eslint-plugin-react-hooks",
-        "eslint-plugin-react-refresh",
-        "lodash"
+        "jspdf"
       ],
       "rootFiles": [
         ".aiox-core",
@@ -2939,13 +2919,19 @@
         ".gitattributes",
         ".github",
         ".gitignore",
+        "AGENTS.md",
         "CLAUDE.md",
+        "GEMINI.md",
         "README.md",
+        "android",
+        "assets",
+        "capacitor.config.ts",
         "docs",
         "firebase.json",
         "firestore.indexes.json",
         "firestore.rules",
         "index.html",
+        "ios",
         "package-lock.json",
         "package.json",
         "public",
@@ -4516,40 +4502,40 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-01T22:59:09Z",
+    "pushedAt": "2026-12-03T00:14:15Z",
     "category": "Mobile & Multiplataforma",
     "techStack": {
       "primaryLanguage": "Dart",
       "languages": [
         {
           "name": "Dart",
-          "size": 156824,
-          "percentage": 91.8
+          "size": 142304,
+          "percentage": 90.8
         },
         {
           "name": "HTML",
-          "size": 6762,
-          "percentage": 4
+          "size": 6807,
+          "percentage": 4.3
         },
         {
           "name": "Swift",
           "size": 5013,
-          "percentage": 2.9
+          "percentage": 3.2
         },
         {
           "name": "Nix",
           "size": 1543,
-          "percentage": 0.9
+          "percentage": 1
+        },
+        {
+          "name": "JavaScript",
+          "size": 614,
+          "percentage": 0.4
         },
         {
           "name": "CSS",
           "size": 527,
           "percentage": 0.3
-        },
-        {
-          "name": "Kotlin",
-          "size": 122,
-          "percentage": 0.1
         }
       ],
       "frameworks": [
@@ -9030,14 +9016,14 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-01T02:35:42Z",
+    "pushedAt": "2026-12-02T03:03:00Z",
     "category": "Outros Projetos",
     "techStack": {
       "primaryLanguage": "HTML",
       "languages": [
         {
           "name": "HTML",
-          "size": 237204,
+          "size": 237408,
           "percentage": 77
         },
         {
@@ -9230,20 +9216,20 @@
     "effectiveDescription": "Site Tuna Luso Brasileira",
     "createdAt": "2026-10-06T12:32:02Z",
     "updatedAt": "2026-10-31T20:17:27Z",
-    "pushedAt": "2026-11-30T12:10:39Z",
+    "pushedAt": "2026-12-02T13:00:30Z",
     "category": "Sites Institucionais & Portais",
     "techStack": {
       "primaryLanguage": "TypeScript",
       "languages": [
         {
           "name": "TypeScript",
-          "size": 656091,
-          "percentage": 85.3
+          "size": 663345,
+          "percentage": 85.5
         },
         {
           "name": "JavaScript",
           "size": 67488,
-          "percentage": 8.8
+          "percentage": 8.7
         },
         {
           "name": "Python",
