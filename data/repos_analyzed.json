@@ -9016,14 +9016,14 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-05T20:42:06Z",
+    "pushedAt": "2026-12-06T07:49:14Z",
     "category": "Outros Projetos",
     "techStack": {
       "primaryLanguage": "HTML",
       "languages": [
         {
           "name": "HTML",
-          "size": 237240,
+          "size": 237242,
           "percentage": 77
         },
         {
@@ -9932,6 +9932,46 @@
         "src",
         "tsconfig.json",
         "vite.config.ts"
+      ]
+    }
+  },
+  {
+    "name": "Telegram-Channel-Cloner",
+    "url": "https://github.com/sandropeixoto/Telegram-Channel-Cloner",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "Standalone Telegram channel and group content cloner",
+    "readmeSummary": "Ferramenta interativa para copiar mensagens e mídias de canais, grupos e tópicos de fóruns do Telegram para canais de backup. A clonagem é de conteúdo: ela não recria membros, permissões ou a estrutura de grupos no de...",
+    "effectiveDescription": "Standalone Telegram channel and group content cloner",
+    "createdAt": "2026-12-06T15:56:59Z",
+    "updatedAt": "2026-12-06T15:57:09Z",
+    "pushedAt": "2026-12-06T15:57:04Z",
+    "category": "Comunicação, Automação & Bots",
+    "techStack": {
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "size": 28946,
+          "percentage": 100
+        }
+      ],
+      "frameworks": [],
+      "libraries": [],
+      "databases": [],
+      "cloud": [],
+      "tools": [],
+      "keyDependencies": [
+        "Telethon",
+        "python-dotenv"
+      ],
+      "rootFiles": [
+        ".env.example",
+        ".gitignore",
+        "AGENTS.md",
+        "README.md",
+        "requirements.txt",
+        "telegram_backup.py"
       ]
     }
   }
