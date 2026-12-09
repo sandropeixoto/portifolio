@@ -402,20 +402,20 @@
     "effectiveDescription": "Sistema automatizado de web scraping de anúncios da OLX com persistência MySQL/SQLite, alertas WhatsApp (UazAPI) e painel web.",
     "createdAt": "2026-05-21T11:32:22Z",
     "updatedAt": "2026-12-01T00:35:11Z",
-    "pushedAt": "2026-12-02T10:56:43Z",
+    "pushedAt": "2026-12-09T00:49:34Z",
     "category": "Comunicação, Automação & Bots",
     "techStack": {
       "primaryLanguage": "TypeScript",
       "languages": [
         {
           "name": "TypeScript",
-          "size": 829027,
-          "percentage": 73.5
+          "size": 957893,
+          "percentage": 75
         },
         {
           "name": "Python",
-          "size": 294997,
-          "percentage": 26.2
+          "size": 315421,
+          "percentage": 24.7
         },
         {
           "name": "Batchfile",
@@ -9016,7 +9016,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-08T02:18:07Z",
+    "pushedAt": "2026-12-08T18:47:13Z",
     "category": "Outros Projetos",
     "techStack": {
       "primaryLanguage": "HTML",
@@ -9444,7 +9444,7 @@
     "effectiveDescription": "Estúdio portátil para planejar e montar vídeos do canal Átomo Quântico",
     "createdAt": "2026-11-11T13:50:29Z",
     "updatedAt": "2026-11-12T11:53:38Z",
-    "pushedAt": "2026-11-30T18:20:08Z",
+    "pushedAt": "2026-12-08T22:27:21Z",
     "category": "Backends, APIs & Serviços",
     "techStack": {
       "primaryLanguage": "Python",
