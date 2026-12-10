@@ -402,20 +402,20 @@
     "effectiveDescription": "Sistema automatizado de web scraping de anúncios da OLX com persistência MySQL/SQLite, alertas WhatsApp (UazAPI) e painel web.",
     "createdAt": "2026-05-21T11:32:22Z",
     "updatedAt": "2026-12-01T00:35:11Z",
-    "pushedAt": "2026-12-09T00:49:34Z",
+    "pushedAt": "2026-12-09T20:49:54Z",
     "category": "Comunicação, Automação & Bots",
     "techStack": {
       "primaryLanguage": "TypeScript",
       "languages": [
         {
           "name": "TypeScript",
-          "size": 957893,
-          "percentage": 75
+          "size": 982810,
+          "percentage": 74.5
         },
         {
           "name": "Python",
-          "size": 315421,
-          "percentage": 24.7
+          "size": 332382,
+          "percentage": 25.2
         },
         {
           "name": "Batchfile",
@@ -584,25 +584,25 @@
     "effectiveDescription": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
     "createdAt": "2026-08-04T16:30:41Z",
     "updatedAt": "2026-12-02T13:41:46Z",
-    "pushedAt": "2026-12-05T21:13:00Z",
+    "pushedAt": "2026-12-09T21:08:41Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
       "primaryLanguage": "HTML",
       "languages": [
         {
           "name": "HTML",
-          "size": 1482999,
-          "percentage": 52.6
+          "size": 1484779,
+          "percentage": 51.3
         },
         {
           "name": "TypeScript",
-          "size": 1056545,
-          "percentage": 37.5
+          "size": 1125816,
+          "percentage": 38.9
         },
         {
           "name": "JavaScript",
-          "size": 227176,
-          "percentage": 8.1
+          "size": 232672,
+          "percentage": 8
         },
         {
           "name": "CSS",
@@ -2844,7 +2844,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-03T10:31:24Z",
+    "pushedAt": "2026-12-09T23:22:54Z",
     "category": "Sistemas de Gestão & Governança",
     "techStack": {
       "primaryLanguage": "JavaScript",
@@ -2932,6 +2932,7 @@
         "firestore.rules",
         "index.html",
         "ios",
+        "output",
         "package-lock.json",
         "package.json",
         "public",
@@ -4502,7 +4503,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-03T14:55:42Z",
+    "pushedAt": "2026-12-09T22:00:32Z",
     "category": "Mobile & Multiplataforma",
     "techStack": {
       "primaryLanguage": "Dart",
@@ -9016,14 +9017,14 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-08T18:47:13Z",
+    "pushedAt": "2026-12-09T11:41:02Z",
     "category": "Outros Projetos",
     "techStack": {
       "primaryLanguage": "HTML",
       "languages": [
         {
           "name": "HTML",
-          "size": 238246,
+          "size": 238244,
           "percentage": 77.1
         },
         {
@@ -9972,6 +9973,77 @@
         "README.md",
         "requirements.txt",
         "telegram_backup.py"
+      ]
+    }
+  },
+  {
+    "name": "Nano-Affiliate-Hub",
+    "url": "https://github.com/sandropeixoto/Nano-Affiliate-Hub",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "API central para receber links de produtos, identificar o marketplace e gerar links de afiliado associados às credenciais da própria organização. O primeiro incremento segue a recomendação do PRD: começar pelo serviço...",
+    "effectiveDescription": "API central para receber links de produtos, identificar o marketplace e gerar links de afiliado associados às credenciais da própria organização. O primeiro incremento segue a recomendação do PRD: começar pelo serviço...",
+    "createdAt": "2026-12-09T16:11:47Z",
+    "updatedAt": "2026-12-09T16:12:02Z",
+    "pushedAt": "2026-12-09T18:57:04Z",
+    "category": "Inteligência Artificial & Agentes",
+    "techStack": {
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 132362,
+          "percentage": 88.6
+        },
+        {
+          "name": "CSS",
+          "size": 16433,
+          "percentage": 11
+        },
+        {
+          "name": "HTML",
+          "size": 642,
+          "percentage": 0.4
+        }
+      ],
+      "frameworks": [
+        "React",
+        "Vite",
+        "Hono"
+      ],
+      "libraries": [],
+      "databases": [],
+      "cloud": [
+        "Cloudflare Workers"
+      ],
+      "tools": [],
+      "keyDependencies": [
+        "@hono/swagger-ui",
+        "@hono/zod-openapi",
+        "hono",
+        "zod",
+        "@cloudflare/vitest-plugin",
+        "@cloudflare/workers-types",
+        "@vitejs/plugin-react",
+        "react",
+        "react-dom",
+        "vite",
+        "vitest",
+        "wrangler"
+      ],
+      "rootFiles": [
+        ".github",
+        ".gitignore",
+        "AGENTS.md",
+        "README.md",
+        "apps",
+        "docs",
+        "migrations",
+        "package-lock.json",
+        "package.json",
+        "tsconfig.json",
+        "vitest.config.ts"
       ]
     }
   }
