@@ -408,7 +408,7 @@
     "effectiveDescription": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
     "createdAt": "2026-08-04T16:30:41Z",
     "updatedAt": "2026-12-02T13:41:46Z",
-    "pushedAt": "2026-12-09T21:08:41Z",
+    "pushedAt": "2026-12-10T14:57:26Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -417,16 +417,16 @@
         {
           "name": "HTML",
           "size": 1484779,
-          "percentage": 51.3
+          "percentage": 51.2
         },
         {
           "name": "TypeScript",
-          "size": 1125816,
-          "percentage": 38.9
+          "size": 1129818,
+          "percentage": 39
         },
         {
           "name": "JavaScript",
-          "size": 232672,
+          "size": 232980,
           "percentage": 8
         },
         {
@@ -437,7 +437,7 @@
         {
           "name": "Kotlin",
           "size": 21736,
-          "percentage": 0.8
+          "percentage": 0.7
         }
       ],
       "frameworks": [],
@@ -1934,7 +1934,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-10T12:58:13Z",
+    "pushedAt": "2026-12-10T18:27:51Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -6653,7 +6653,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-10T13:24:37Z",
+    "pushedAt": "2026-12-10T13:25:03Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6661,13 +6661,18 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 239712,
-          "percentage": 77.2
+          "size": 225594,
+          "percentage": 70.1
         },
         {
           "name": "JavaScript",
-          "size": 70916,
-          "percentage": 22.8
+          "size": 81129,
+          "percentage": 25.2
+        },
+        {
+          "name": "CSS",
+          "size": 15008,
+          "percentage": 4.7
         }
       ],
       "frameworks": [],
@@ -7139,7 +7144,7 @@
     "effectiveDescription": "Guia Turistico do Pará",
     "createdAt": "2026-11-19T15:27:12Z",
     "updatedAt": "2026-11-19T15:27:34Z",
-    "pushedAt": "2026-12-10T13:11:28Z",
+    "pushedAt": "2026-12-10T15:59:28Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7147,18 +7152,18 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 337859,
-          "percentage": 98.4
-        },
-        {
-          "name": "HTML",
-          "size": 2702,
-          "percentage": 0.8
+          "size": 486585,
+          "percentage": 98.8
         },
         {
           "name": "CSS",
-          "size": 2697,
-          "percentage": 0.8
+          "size": 3075,
+          "percentage": 0.6
+        },
+        {
+          "name": "HTML",
+          "size": 2758,
+          "percentage": 0.6
         }
       ],
       "frameworks": [
