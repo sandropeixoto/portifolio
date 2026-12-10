@@ -6,16 +6,12 @@ Aplicação interativa em HTML com **Mapa Mental Navegável** e visualização e
 
 ## 🚀 Como Visualizar Localmente
 
-Basta abrir o arquivo `index.html` em qualquer navegador:
-
-```bash
-open index.html
-```
+Basta abrir o arquivo `index.html` diretamente no navegador (duplo clique no Windows/macOS, `xdg-open index.html` no Linux ou `open index.html` no macOS):
 
 Ou executar com um servidor HTTP leve local:
 
 ```bash
-npx serve . -p 3333
+npm run serve
 ```
 E acessar: `http://localhost:3333`
 
@@ -45,10 +41,10 @@ O workflow roda automaticamente a cada **6 horas** (`00:23`, `06:23`, `12:23` e 
 ### 2. Manual pela Interface do GitHub
 1. Acesse a aba **Actions** neste repositório.
 2. Selecione o workflow **Atualizar Portfólio & Mapa Mental**.
-3. Clique em **Run workflow**. (Você pode deixar o campo vazio para verificar tudo ou informar o nome exato de um repositório).
+3. Clique em **Run workflow**. (Você pode deixar o campo vazio para verificar tudo, informar o nome exato de um repositório ou marcar `force_refresh` para reanalisar todos os projetos).
 
 ### 3. Atualização imediata após push em outro repositório
-O agendamento diário descobre repositórios novos na próxima varredura. Para atualizar logo após um push na branch principal (`main`), adicione o seguinte step no workflow existente daquele projeto:
+O agendamento a cada 6 horas descobre repositórios novos na próxima varredura. Para atualizar logo após um push na branch principal (`main`), adicione o seguinte step no workflow existente daquele projeto:
 
 ```yaml
 - name: 🔔 Notificar Portfólio
@@ -61,7 +57,20 @@ O agendamento diário descobre repositórios novos na próxima varredura. Para a
     GH_TOKEN: ${{ secrets.PAT_UPDATE_PORTFOLIO }}
 ```
 
-O mesmo secret `PAT_UPDATE_PORTFOLIO` precisa estar configurado neste repositório e nos projetos que farão a notificação. A notificação por push só funciona nos projetos em que esse step foi instalado; a varredura diária continua cobrindo repositórios sem ele.
+O mesmo secret `PAT_UPDATE_PORTFOLIO` precisa estar configurado neste repositório e nos projetos que farão a notificação. A notificação por push só funciona nos projetos em que esse step foi instalado; a varredura periódica a cada 6 horas continua cobrindo repositórios sem ele.
+
+---
+
+## 🛠️ Comandos Úteis & Testes
+
+```bash
+npm test            # Executa a suíte de testes unitários nativa (node --test)
+npm run build       # Regera index.html a partir de src/ e data/repos_analyzed.json
+npm run build:dist  # Regera index.html e gera o artefato limpo em dist/index.html
+npm run reclassify  # Normaliza taxonomia/categorias localmente e regera index.html
+npm run sync        # Sincronização incremental via GitHub CLI (requer GH_TOKEN)
+npm run sync:force  # Reanalisa todos os repositórios no GitHub (requer GH_TOKEN)
+```
 
 ---
 
@@ -71,13 +80,23 @@ O mesmo secret `PAT_UPDATE_PORTFOLIO` precisa estar configurado neste repositór
 portifolio/
 ├── .github/
 │   └── workflows/
-│       └── update-map.yml          # GitHub Action com triggers agendado, manual e por evento
+│       └── update-map.yml          # GitHub Action com testes, sync, build e deploy no Pages
+├── src/
+│   ├── template.html               # Estrutura HTML base da aplicação
+│   ├── styles.css                  # Estilos e responsividade
+│   └── app.js                      # Lógica do Mapa Mental SVG, Grade, Busca e Drawer
 ├── scripts/
+│   ├── analyzer.js                 # Funções puras de parsing, detecção de stack e categorização
+│   ├── html_utils.js               # Sanitização de payload e escape XSS/JSON
 │   ├── update_incremental.js       # Mecanismo de sincronização delta / cirúrgica
-│   └── generate_html.js            # Gerador do mapa mental HTML a partir do dataset
+│   └── generate_html.js            # Gerador do mapa mental HTML autocontido
+├── tests/
+│   ├── analyzer.test.js            # Testes unitários do analisador e categorização
+│   └── generate_html.test.js       # Testes de geração segura do HTML
 ├── data/
 │   └── repos_analyzed.json         # Base de dados estruturada com os repositórios analisados
 ├── index.html                      # Interface web moderna com o Mapa Mental navegável
+├── package.json
 ├── .gitignore
 └── README.md
 ```

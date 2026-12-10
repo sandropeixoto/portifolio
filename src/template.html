@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Mental - Portfólio de Repositórios | Sandro Peixoto</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+__STYLES__
+  </style>
+</head>
+<body>
+
+  <!-- Backdrop for drawer -->
+  <div id="drawer-backdrop"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <div class="brand-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M3 12h3m12 0h3M12 3v3m0 12v3"></path>
+          <path d="M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6l2.1-2.1"></path>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>Sandro Peixoto <span style="font-size:12px; font-weight:500; color:var(--accent); background:rgba(6,182,212,0.1); padding:2px 8px; border-radius:999px; border:1px solid rgba(6,182,212,0.25);">GitHub Ecosystem</span></h1>
+        <p>Mapa mental navegável e stacks dos __TOTAL_COUNT__ repositórios</p>
+      </div>
+    </div>
+
+    <div class="stats-pills">
+      <span>Total: <strong>__TOTAL_COUNT__ repos</strong></span>
+      <span style="opacity:0.3">|</span>
+      <span>🔒 Privados: <strong>__PRIVATE_COUNT__</strong></span>
+      <span style="opacity:0.3">|</span>
+      <span>🌐 Públicos: <strong>__PUBLIC_COUNT__</strong></span>
+      <span style="opacity:0.3">|</span>
+      <span>⚛️ React: <strong>__REACT_COUNT__</strong></span>
+      <span style="opacity:0.3">|</span>
+      <span>🔥 Firebase: <strong>__FIREBASE_COUNT__</strong></span>
+    </div>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="searchInput" aria-label="Filtrar repositórios por nome, stack, banco ou pacote" placeholder="Filtrar por nome, stack, banco, pacote..." autocomplete="off">
+        <span class="kbd-shortcut">/</span>
+      </div>
+
+      <div class="view-toggle">
+        <button type="button" id="viewMapBtn" class="active">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+          Mapa Mental
+        </button>
+        <button type="button" id="viewGridBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+          Grade
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Filter Category Chips -->
+  <div class="filter-bar" id="categoryFilterBar" role="toolbar" aria-label="Filtrar por categoria">
+    <button type="button" class="filter-chip active" data-category="ALL" aria-pressed="true">
+      <span>Todos os Projetos</span>
+      <span class="chip-count">__TOTAL_COUNT__</span>
+    </button>
+  </div>
+
+  <!-- Main Viewport -->
+  <div class="main-viewport">
+    <!-- View 1: Mind Map SVG Canvas -->
+    <div id="mindmap-container">
+      <svg id="mindmap-svg"></svg>
+
+      <div class="map-empty-state" id="mapEmptyState">
+        <div style="font-size:36px; margin-bottom:10px;">🔍</div>
+        <h3>Nenhum repositório encontrado</h3>
+        <p>Tente ajustar o termo da busca ou o filtro de categoria.</p>
+      </div>
+
+      <!-- Zoom/Pan Controls -->
+      <div class="map-controls">
+        <button type="button" id="zoomInBtn" title="Aumentar Zoom" aria-label="Aumentar zoom">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+        </button>
+        <button type="button" id="zoomOutBtn" title="Diminuir Zoom" aria-label="Diminuir zoom">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+        </button>
+        <button type="button" id="zoomResetBtn" title="Centralizar e Encaixar" aria-label="Centralizar e encaixar mapa na tela">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6m0 6v6h-6M9 21H3v-6m0-6V3h6"></path></svg>
+        </button>
+        <div class="map-controls-divider"></div>
+        <button type="button" id="toggleAllBtn" title="Recolher ou Expandir Categorias" aria-label="Recolher ou expandir todas as categorias">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="7 13 12 18 17 13"></polyline><polyline points="7 6 12 11 17 6"></polyline></svg>
+        </button>
+      </div>
+
+      <!-- Legend -->
+      <div class="map-legend">
+        <div class="legend-item"><div class="legend-dot" style="background:#3178c6"></div> TypeScript</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#f7df1e"></div> JavaScript</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#4f5d95"></div> PHP</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#3572A5"></div> Python</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#00B4AB"></div> Dart/Flutter</div>
+        <div class="legend-item">🔒 Privado</div>
+        <div class="legend-item">🌐 Público</div>
+      </div>
+    </div>
+
+    <!-- View 2: Cards Grid -->
+    <div id="grid-container">
+      <div class="grid-wrapper" id="gridContent"></div>
+    </div>
+  </div>
+
+  <!-- Detail Slide-Over Drawer -->
+  <div id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-header">
+      <div class="drawer-title-wrap">
+        <span class="drawer-category" id="drawerCategory">Categoria</span>
+        <h2 class="drawer-title" id="drawerTitle">Nome do Repositório</h2>
+      </div>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" title="Fechar (Esc)" aria-label="Fechar painel de detalhes">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Visibility & Dates Banner -->
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+        <div id="drawerBadges" style="display:flex; gap:6px;"></div>
+        <span id="drawerDates" style="font-size:11px; color:var(--text-dim); font-family:var(--font-mono);"></span>
+      </div>
+
+      <!-- Description -->
+      <div class="drawer-section">
+        <div class="drawer-section-title">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+          Descrição &amp; Propósito
+        </div>
+        <p class="drawer-desc" id="drawerDesc">Sem descrição fornecida.</p>
+      </div>
+
+      <!-- Languages Breakdown -->
+      <div class="drawer-section">
+        <div class="drawer-section-title">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          Composição de Linguagens
+        </div>
+        <div class="lang-bar-container" id="drawerLangBar"></div>
+        <div class="lang-legend" id="drawerLangLegend"></div>
+      </div>
+
+      <!-- Frameworks & UI -->
+      <div class="drawer-section">
+        <div class="drawer-section-title">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          Frameworks, UI &amp; Bibliotecas
+        </div>
+        <div class="stack-grid" id="drawerFrameworks"></div>
+      </div>
+
+      <!-- Backend, Cloud & Infra -->
+      <div class="drawer-section">
+        <div class="drawer-section-title">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+          Backend, Cloud &amp; Banco de Dados
+        </div>
+        <div class="stack-grid" id="drawerInfra"></div>
+      </div>
+
+      <!-- Key Dependencies -->
+      <div class="drawer-section">
+        <div class="drawer-section-title">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+          Principais Dependências Detectadas
+        </div>
+        <div class="stack-grid" id="drawerDeps"></div>
+      </div>
+    </div>
+
+    <div class="drawer-footer">
+      <a href="#" target="_blank" rel="noopener noreferrer" id="drawerGithubLink" class="btn-github">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <span id="drawerGithubLinkText">Ver Repositório no GitHub</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Embedded Repositories Data
+    const REPOSITORIES = __REPOS_JSON__;
+__SCRIPT__
+  </script>
+</body>
+</html>

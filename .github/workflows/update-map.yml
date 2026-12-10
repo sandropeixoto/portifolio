@@ -12,18 +12,26 @@ on:
         description: 'Nome do repositório específico (ou vazio para modo incremental)'
         required: false
         default: ''
+      force_refresh:
+        description: 'Reanalisar todos os repositórios para atualizar taxonomia e categorias'
+        type: boolean
+        required: false
+        default: false
 
   # 3. Notificação externa disparada por push em outros repositórios
   repository_dispatch:
     types: [repo_updated]
 
-  # 4. Atualização automática ao alterar scripts, dados ou workflow na branch main
+  # 4. Atualização automática ao alterar scripts, template, testes, dados ou workflow na branch main
   push:
     branches: [main]
     paths:
       - 'scripts/**'
+      - 'src/**'
+      - 'tests/**'
       - 'data/**'
       - 'index.html'
+      - 'package.json'
       - '.github/workflows/update-map.yml'
 
 permissions:
@@ -47,6 +55,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Executar Testes Unitários
+        run: npm test
+
       - name: Validar token para leitura dos repositórios
         env:
           PAT_UPDATE_PORTFOLIO: ${{ secrets.PAT_UPDATE_PORTFOLIO }}
@@ -60,8 +71,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.PAT_UPDATE_PORTFOLIO }}
           TARGET_REPO: ${{ github.event.client_payload.repo || github.event.inputs.target_repo }}
+          FORCE_REFRESH: ${{ github.event.inputs.force_refresh }}
         run: |
           node scripts/update_incremental.js
+
+      - name: Gerar HTML e Artefato Limpo para GitHub Pages
+        run: |
+          node scripts/generate_html.js --dist
 
       - name: Commit e Push das alterações
         run: |
@@ -76,21 +92,22 @@ jobs:
             git push origin HEAD
           fi
 
-      # Opcional: Se o GitHub Pages estiver configurado como "GitHub Actions" nas configurações do repositório
       - name: Setup Pages
-        if: success()
         uses: actions/configure-pages@v5
-        continue-on-error: true
 
       - name: Upload Pages Artifact
-        if: success()
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
-        continue-on-error: true
+          path: 'dist'
 
+  deploy-pages:
+    needs: update-portfolio
+    if: success()
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
-        if: success()
         id: deployment
         uses: actions/deploy-pages@v4
-        continue-on-error: true
