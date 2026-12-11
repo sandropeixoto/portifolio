@@ -1934,7 +1934,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-10T18:27:51Z",
+    "pushedAt": "2026-12-11T00:51:18Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -3214,7 +3214,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-09T22:00:32Z",
+    "pushedAt": "2026-12-11T14:48:04Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -6653,7 +6653,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-10T13:25:03Z",
+    "pushedAt": "2026-12-10T23:06:52Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6661,7 +6661,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 225594,
+          "size": 225637,
           "percentage": 70.1
         },
         {
@@ -6995,7 +6995,7 @@
     "effectiveDescription": "Estúdio portátil para planejar e montar vídeos do canal Átomo Quântico",
     "createdAt": "2026-11-11T13:50:29Z",
     "updatedAt": "2026-11-12T11:53:38Z",
-    "pushedAt": "2026-12-08T22:27:21Z",
+    "pushedAt": "2026-12-11T00:40:33Z",
     "category": "Backends, APIs & Serviços",
     "analyzerVersion": 2,
     "techStack": {
