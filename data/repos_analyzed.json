@@ -1675,7 +1675,7 @@
     "effectiveDescription": "Robô inteligente de atendimento via WhatsApp integrado a LLMs e mensageria UazAPI com esteira de avaliação e suporte.",
     "createdAt": "2026-08-23T11:52:21Z",
     "updatedAt": "2026-11-11T01:10:28Z",
-    "pushedAt": "2026-11-25T21:49:40Z",
+    "pushedAt": "2026-12-12T22:58:09Z",
     "category": "Comunicação, Automação & Bots",
     "analyzerVersion": 2,
     "techStack": {
@@ -1683,13 +1683,13 @@
       "languages": [
         {
           "name": "PHP",
-          "size": 1249820,
-          "percentage": 82.6
+          "size": 1370677,
+          "percentage": 83.7
         },
         {
           "name": "Hack",
-          "size": 255721,
-          "percentage": 16.9
+          "size": 259956,
+          "percentage": 15.9
         },
         {
           "name": "CSS",
@@ -1934,7 +1934,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-11T00:51:18Z",
+    "pushedAt": "2026-12-12T20:01:37Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1943,11 +1943,11 @@
         {
           "name": "JavaScript",
           "size": 5734579,
-          "percentage": 94.8
+          "percentage": 94.7
         },
         {
           "name": "TypeScript",
-          "size": 124167,
+          "size": 125567,
           "percentage": 2.1
         },
         {
@@ -6653,7 +6653,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-11T15:23:55Z",
+    "pushedAt": "2026-12-12T09:45:40Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
