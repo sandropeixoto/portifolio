@@ -287,7 +287,7 @@
     "effectiveDescription": "Sistema automatizado de web scraping de anúncios da OLX com persistência MySQL/SQLite, alertas WhatsApp (UazAPI) e painel web.",
     "createdAt": "2026-05-21T11:32:22Z",
     "updatedAt": "2026-12-01T00:35:11Z",
-    "pushedAt": "2026-12-09T20:49:54Z",
+    "pushedAt": "2026-12-13T20:49:31Z",
     "category": "Comunicação, Automação & Bots",
     "analyzerVersion": 2,
     "techStack": {
@@ -295,7 +295,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 982810,
+          "size": 984462,
           "percentage": 74.5
         },
         {
@@ -811,7 +811,7 @@
     "effectiveDescription": "Plataforma para gestão centralizada e automação de instâncias WhatsApp via UazAPI, disparos em lote e atendimento inteligente.",
     "createdAt": "2026-02-24T11:12:57Z",
     "updatedAt": "2026-11-12T14:12:23Z",
-    "pushedAt": "2026-11-12T13:12:19Z",
+    "pushedAt": "2026-12-13T21:01:16Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1675,7 +1675,7 @@
     "effectiveDescription": "Robô inteligente de atendimento via WhatsApp integrado a LLMs e mensageria UazAPI com esteira de avaliação e suporte.",
     "createdAt": "2026-08-23T11:52:21Z",
     "updatedAt": "2026-11-11T01:10:28Z",
-    "pushedAt": "2026-12-12T22:58:09Z",
+    "pushedAt": "2026-12-13T20:48:00Z",
     "category": "Comunicação, Automação & Bots",
     "analyzerVersion": 2,
     "techStack": {
@@ -1683,13 +1683,13 @@
       "languages": [
         {
           "name": "PHP",
-          "size": 1370677,
+          "size": 1376675,
           "percentage": 83.7
         },
         {
           "name": "Hack",
           "size": 259956,
-          "percentage": 15.9
+          "percentage": 15.8
         },
         {
           "name": "CSS",
@@ -1934,7 +1934,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-12T20:01:37Z",
+    "pushedAt": "2026-12-13T20:07:59Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1943,12 +1943,12 @@
         {
           "name": "JavaScript",
           "size": 5734579,
-          "percentage": 94.7
+          "percentage": 94.6
         },
         {
           "name": "TypeScript",
-          "size": 125567,
-          "percentage": 2.1
+          "size": 135250,
+          "percentage": 2.2
         },
         {
           "name": "Handlebars",
@@ -3214,7 +3214,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-11T14:48:04Z",
+    "pushedAt": "2026-12-13T19:53:43Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -3222,28 +3222,28 @@
       "languages": [
         {
           "name": "Dart",
-          "size": 142548,
-          "percentage": 88.3
+          "size": 145987,
+          "percentage": 88.1
         },
         {
           "name": "HTML",
-          "size": 11280,
-          "percentage": 7
+          "size": 11930,
+          "percentage": 7.2
         },
         {
           "name": "Swift",
           "size": 5013,
-          "percentage": 3.1
+          "percentage": 3
         },
         {
           "name": "Nix",
           "size": 1543,
-          "percentage": 1
+          "percentage": 0.9
         },
         {
           "name": "JavaScript",
-          "size": 614,
-          "percentage": 0.4
+          "size": 775,
+          "percentage": 0.5
         },
         {
           "name": "CSS",
@@ -6653,7 +6653,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-12T09:45:40Z",
+    "pushedAt": "2026-12-13T04:41:05Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
