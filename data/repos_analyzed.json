@@ -408,7 +408,7 @@
     "effectiveDescription": "O Gestor de Pedidos (Fluxo Gestor) é uma solução enterprise completa para gestão operacional de vendas, acompanhamento visual de esteira de produção (Kanban), roteirização e despacho de entregas, inteligência de frete dinâmico duplo, automação de notificações via WhatsApp, força de vendas externa com portal de representantes comerciais.",
     "createdAt": "2026-08-04T16:30:41Z",
     "updatedAt": "2026-12-02T13:41:46Z",
-    "pushedAt": "2026-12-10T14:57:26Z",
+    "pushedAt": "2026-12-14T12:33:57Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -421,7 +421,7 @@
         },
         {
           "name": "TypeScript",
-          "size": 1129818,
+          "size": 1132044,
           "percentage": 39
         },
         {
@@ -811,7 +811,7 @@
     "effectiveDescription": "Plataforma para gestão centralizada e automação de instâncias WhatsApp via UazAPI, disparos em lote e atendimento inteligente.",
     "createdAt": "2026-02-24T11:12:57Z",
     "updatedAt": "2026-11-12T14:12:23Z",
-    "pushedAt": "2026-12-13T21:01:16Z",
+    "pushedAt": "2026-12-14T00:01:56Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1675,7 +1675,7 @@
     "effectiveDescription": "Robô inteligente de atendimento via WhatsApp integrado a LLMs e mensageria UazAPI com esteira de avaliação e suporte.",
     "createdAt": "2026-08-23T11:52:21Z",
     "updatedAt": "2026-11-11T01:10:28Z",
-    "pushedAt": "2026-12-13T20:48:00Z",
+    "pushedAt": "2026-12-14T00:45:24Z",
     "category": "Comunicação, Automação & Bots",
     "analyzerVersion": 2,
     "techStack": {
@@ -1934,7 +1934,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-13T20:07:59Z",
+    "pushedAt": "2026-12-14T12:18:05Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1942,22 +1942,22 @@
       "languages": [
         {
           "name": "JavaScript",
-          "size": 5734579,
-          "percentage": 94.6
+          "size": 5758752,
+          "percentage": 94.3
         },
         {
           "name": "TypeScript",
-          "size": 135250,
-          "percentage": 2.2
+          "size": 154212,
+          "percentage": 2.5
         },
         {
           "name": "Handlebars",
           "size": 64108,
-          "percentage": 1.1
+          "percentage": 1
         },
         {
           "name": "CSS",
-          "size": 47895,
+          "size": 49686,
           "percentage": 0.8
         },
         {
@@ -3214,7 +3214,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-13T19:53:43Z",
+    "pushedAt": "2026-12-14T01:29:17Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -3222,13 +3222,13 @@
       "languages": [
         {
           "name": "Dart",
-          "size": 145987,
-          "percentage": 88.1
+          "size": 149950,
+          "percentage": 88.3
         },
         {
           "name": "HTML",
           "size": 11930,
-          "percentage": 7.2
+          "percentage": 7
         },
         {
           "name": "Swift",
@@ -6653,7 +6653,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-13T04:41:05Z",
+    "pushedAt": "2026-12-13T21:56:13Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6661,7 +6661,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 225637,
+          "size": 225639,
           "percentage": 70.1
         },
         {
