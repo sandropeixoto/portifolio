@@ -287,7 +287,7 @@
     "effectiveDescription": "Sistema automatizado de web scraping de anúncios da OLX com persistência MySQL/SQLite, alertas WhatsApp (UazAPI) e painel web.",
     "createdAt": "2026-05-21T11:32:22Z",
     "updatedAt": "2026-12-01T00:35:11Z",
-    "pushedAt": "2026-12-15T11:39:04Z",
+    "pushedAt": "2026-12-15T14:27:06Z",
     "category": "Comunicação, Automação & Bots",
     "analyzerVersion": 2,
     "techStack": {
@@ -295,13 +295,13 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 1010790,
-          "percentage": 75
+          "size": 1038748,
+          "percentage": 75.5
         },
         {
           "name": "Python",
           "size": 332382,
-          "percentage": 24.7
+          "percentage": 24.2
         },
         {
           "name": "Batchfile",
@@ -460,7 +460,7 @@
     "effectiveDescription": "Aplicação web imersiva e minimalista focada em produtividade pessoal, foco e bem-estar digital.",
     "createdAt": "2018-09-26T15:03:56Z",
     "updatedAt": "2026-11-06T23:56:55Z",
-    "pushedAt": "2026-12-15T12:11:29Z",
+    "pushedAt": "2026-12-16T03:20:29Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -468,18 +468,18 @@
       "languages": [
         {
           "name": "JavaScript",
-          "size": 5808210,
-          "percentage": 85.3
+          "size": 5864693,
+          "percentage": 83.6
         },
         {
           "name": "TypeScript",
-          "size": 580403,
-          "percentage": 8.5
+          "size": 730174,
+          "percentage": 10.4
         },
         {
           "name": "Python",
           "size": 275372,
-          "percentage": 4
+          "percentage": 3.9
         },
         {
           "name": "Handlebars",
@@ -489,12 +489,12 @@
         {
           "name": "PLpgSQL",
           "size": 44557,
-          "percentage": 0.7
+          "percentage": 0.6
         },
         {
           "name": "Shell",
           "size": 37666,
-          "percentage": 0.6
+          "percentage": 0.5
         }
       ],
       "frameworks": [
@@ -504,7 +504,8 @@
       "libraries": [
         "Tailwind CSS",
         "Lucide Icons",
-        "Framer Motion"
+        "Framer Motion",
+        "Radix UI"
       ],
       "databases": [],
       "cloud": [
@@ -519,12 +520,12 @@
         "@capacitor/browser",
         "@capacitor/cli",
         "@capacitor/core",
+        "@capacitor/ios",
+        "@radix-ui/react-dialog",
+        "@radix-ui/react-tooltip",
         "firebase",
         "framer-motion",
-        "lucide-react",
-        "pdf-lib",
-        "react",
-        "react-dom"
+        "lucide-react"
       ]
     }
   },
@@ -596,7 +597,7 @@
     "effectiveDescription": "Aplicação web para coleta, consolidação e revisão do Plano de Contratações Anual (PCA).",
     "createdAt": "2026-06-24T15:02:58Z",
     "updatedAt": "2026-11-06T23:56:52Z",
-    "pushedAt": "2026-11-29T15:42:43Z",
+    "pushedAt": "2026-12-15T22:34:55Z",
     "category": "Backends, APIs & Serviços",
     "analyzerVersion": 2,
     "techStack": {
@@ -626,7 +627,7 @@
     "effectiveDescription": "Portal institucional de autenticação unificada, controle de acesso baseado em papéis (RBAC) e gestão corporativa para órgãos públicos.",
     "createdAt": "2026-03-06T14:33:54Z",
     "updatedAt": "2026-11-06T23:56:52Z",
-    "pushedAt": "2026-10-27T13:25:57Z",
+    "pushedAt": "2026-12-15T22:34:37Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -669,7 +670,9 @@
       ],
       "databases": [],
       "cloud": [],
-      "tools": [],
+      "tools": [
+        "WhatsApp API"
+      ],
       "keyDependencies": [
         "daisyui",
         "tailwindcss"
@@ -686,7 +689,7 @@
     "effectiveDescription": "Este sistema foi desenvolvido para organizações que necessitam de uma solução modular, segura e integrada ao Portal GestorGov, com funcionalidades completas de gestão contratual, rastreamento de cronogramas de pagamento e controle de acesso baseado em papéis (RBAC).",
     "createdAt": "2026-03-16T14:51:08Z",
     "updatedAt": "2026-11-09T17:32:03Z",
-    "pushedAt": "2026-11-29T10:32:58Z",
+    "pushedAt": "2026-12-15T22:34:56Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -811,7 +814,7 @@
     "effectiveDescription": "Plataforma para gestão centralizada e automação de instâncias WhatsApp via UazAPI, disparos em lote e atendimento inteligente.",
     "createdAt": "2026-02-24T11:12:57Z",
     "updatedAt": "2026-11-12T14:12:23Z",
-    "pushedAt": "2026-12-14T00:01:56Z",
+    "pushedAt": "2026-12-15T22:34:37Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -819,7 +822,7 @@
       "languages": [
         {
           "name": "PHP",
-          "size": 1593339,
+          "size": 1593212,
           "percentage": 92
         },
         {
@@ -1174,11 +1177,11 @@
     "isPrivate": true,
     "isFork": false,
     "description": "Portal de Doações",
-    "readmeSummary": "Aplicação da Fundação Pestalozzi do Pará para captação pública e gestão de doações, adesões pela conta de energia, parceiros e conciliação de retornos Equatorial. A rota inicial apresenta as modalidades de doação. O f...",
+    "readmeSummary": "Consulte o índice de documentação do sistema para contratos, regras, dados, testes e migração. Aplicação da Fundação Pestalozzi do Pará para captação pública e gestão de doações, adesões pela conta de energia, parceir...",
     "effectiveDescription": "Portal de Doações",
     "createdAt": "2026-05-30T11:52:59Z",
     "updatedAt": "2026-11-09T13:39:46Z",
-    "pushedAt": "2026-12-15T01:32:34Z",
+    "pushedAt": "2026-12-15T22:33:41Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -3214,7 +3217,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-14T01:29:17Z",
+    "pushedAt": "2026-12-15T22:33:40Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -3401,7 +3404,7 @@
     "effectiveDescription": "Módulo interno do GESTORGOV para controle, geração sequencial anual, rastreabilidade e vinculação lógica de atos administrativos (Dispensas, Contratos, Apostilamentos) da CGLC/DAD/SEFA.",
     "createdAt": "2026-07-13T15:13:38Z",
     "updatedAt": "2026-07-13T17:10:07Z",
-    "pushedAt": "2026-07-13T17:09:33Z",
+    "pushedAt": "2026-12-15T22:01:32Z",
     "category": "Backends, APIs & Serviços",
     "analyzerVersion": 2,
     "techStack": {
@@ -5449,7 +5452,7 @@
     "effectiveDescription": "EstagiárioPlus - Plataforma corporativa para acompanhamento, gestão de contratos e avaliação de estagiários.",
     "createdAt": "2026-02-18T16:53:12Z",
     "updatedAt": "2026-11-06T23:57:15Z",
-    "pushedAt": "2026-04-16T14:18:37Z",
+    "pushedAt": "2026-12-15T22:01:32Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -6653,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-14T14:31:06Z",
+    "pushedAt": "2026-12-15T14:10:10Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6661,7 +6664,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 225635,
+          "size": 225638,
           "percentage": 70.1
         },
         {
@@ -6760,7 +6763,7 @@
     "effectiveDescription": "Plataforma web no Cloudflare Workers para acompanhamento de grupos de trabalho (GTs), subgrupos, entregas e reuniões.",
     "createdAt": "2026-11-05T15:50:08Z",
     "updatedAt": "2026-11-12T16:11:14Z",
-    "pushedAt": "2026-11-30T17:47:58Z",
+    "pushedAt": "2026-12-15T22:34:37Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -6881,7 +6884,7 @@
     "effectiveDescription": "Ferramentas locais para baixar, analisar, transcrever e editar vídeos",
     "createdAt": "2026-10-27T15:09:49Z",
     "updatedAt": "2026-10-27T15:11:12Z",
-    "pushedAt": "2026-10-27T15:11:08Z",
+    "pushedAt": "2026-12-15T22:33:40Z",
     "category": "Ferramentas, CLIs & Utilitários",
     "analyzerVersion": 2,
     "techStack": {
@@ -7025,7 +7028,7 @@
     "effectiveDescription": "Conecta ADVB: projeto do formulário de benefícios e oportunidades entre empresas associadas",
     "createdAt": "2026-11-18T18:50:06Z",
     "updatedAt": "2026-11-18T19:01:18Z",
-    "pushedAt": "2026-11-18T23:22:32Z",
+    "pushedAt": "2026-12-15T23:13:50Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7033,18 +7036,18 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 224762,
-          "percentage": 98.7
+          "size": 239338,
+          "percentage": 98.3
         },
         {
           "name": "CSS",
-          "size": 1741,
-          "percentage": 0.8
+          "size": 2792,
+          "percentage": 1.1
         },
         {
           "name": "HTML",
           "size": 1330,
-          "percentage": 0.6
+          "percentage": 0.5
         }
       ],
       "frameworks": [
@@ -7083,7 +7086,7 @@
     "effectiveDescription": "Aplicação web multiusuário para cadastros de risco, ações e documentos do Comitê de Crise. O frontend React/Vite e a API Hono rodam no mesmo Cloudflare Worker; os dados persistem no D1, e anexos privados ficam no R2. ...",
     "createdAt": "2026-11-18T15:05:31Z",
     "updatedAt": "2026-11-18T18:40:18Z",
-    "pushedAt": "2026-11-19T00:20:59Z",
+    "pushedAt": "2026-12-15T22:33:40Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7472,6 +7475,231 @@
         "vitest",
         "wrangler"
       ]
+    }
+  },
+  {
+    "name": "Money-Follow-You",
+    "url": "https://github.com/sandropeixoto/Money-Follow-You",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "MVP privado em TypeScript para acompanhar contas, cartões, faturas, parcelas e cobranças recorrentes autorizados no Meu Pluggy. A análise é determinística (sem GPT ou outro serviço de IA). A sincronização com a Pluggy...",
+    "effectiveDescription": "MVP privado em TypeScript para acompanhar contas, cartões, faturas, parcelas e cobranças recorrentes autorizados no Meu Pluggy. A análise é determinística (sem GPT ou outro serviço de IA). A sincronização com a Pluggy...",
+    "createdAt": "2026-12-15T22:46:58Z",
+    "updatedAt": "2026-12-15T22:47:08Z",
+    "pushedAt": "2026-12-15T22:47:04Z",
+    "category": "Aplicações Web & SaaS",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 279621,
+          "percentage": 94.3
+        },
+        {
+          "name": "CSS",
+          "size": 11152,
+          "percentage": 3.8
+        },
+        {
+          "name": "JavaScript",
+          "size": 5447,
+          "percentage": 1.8
+        },
+        {
+          "name": "HTML",
+          "size": 352,
+          "percentage": 0.1
+        }
+      ],
+      "frameworks": [
+        "React",
+        "Vite"
+      ],
+      "libraries": [],
+      "databases": [],
+      "cloud": [
+        "Cloudflare Workers"
+      ],
+      "tools": [],
+      "keyDependencies": [
+        "pluggy-js",
+        "react",
+        "react-dom",
+        "react-pluggy-connect",
+        "recharts",
+        "@vitejs/plugin-react",
+        "tsx",
+        "vite",
+        "wrangler"
+      ]
+    }
+  },
+  {
+    "name": "Playground-AI",
+    "url": "https://github.com/sandropeixoto/Playground-AI",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "Laboratório mobile-first para executar e comparar modelos do catálogo OpenRouter. A interface React e a API rodam como um Cloudflare Worker; o D1 guarda o histórico, tempos, tokens, custos e metadados de cada execução...",
+    "effectiveDescription": "Laboratório mobile-first para executar e comparar modelos do catálogo OpenRouter. A interface React e a API rodam como um Cloudflare Worker; o D1 guarda o histórico, tempos, tokens, custos e metadados de cada execução...",
+    "createdAt": "2026-12-15T22:40:47Z",
+    "updatedAt": "2026-12-15T22:40:57Z",
+    "pushedAt": "2026-12-15T22:40:53Z",
+    "category": "Inteligência Artificial & Agentes",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 116413,
+          "percentage": 66.8
+        },
+        {
+          "name": "CSS",
+          "size": 57245,
+          "percentage": 32.8
+        },
+        {
+          "name": "HTML",
+          "size": 489,
+          "percentage": 0.3
+        },
+        {
+          "name": "JavaScript",
+          "size": 121,
+          "percentage": 0.1
+        }
+      ],
+      "frameworks": [
+        "React",
+        "Vite"
+      ],
+      "libraries": [
+        "Lucide Icons"
+      ],
+      "databases": [],
+      "cloud": [
+        "Cloudflare Workers"
+      ],
+      "tools": [],
+      "keyDependencies": [
+        "lucide-react",
+        "react",
+        "react-dom",
+        "@cloudflare/vite-plugin",
+        "@vitejs/plugin-react",
+        "vite",
+        "wrangler"
+      ]
+    }
+  },
+  {
+    "name": "Integra-COMSEFAZ",
+    "url": "https://github.com/sandropeixoto/Integra-COMSEFAZ",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "",
+    "effectiveDescription": "",
+    "createdAt": "2026-12-15T22:40:38Z",
+    "updatedAt": "2026-12-15T22:40:40Z",
+    "pushedAt": "2026-12-15T22:40:43Z",
+    "category": "Outros Projetos",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "N/A",
+      "languages": [],
+      "frameworks": [],
+      "libraries": [],
+      "databases": [],
+      "cloud": [],
+      "tools": [],
+      "keyDependencies": []
+    }
+  },
+  {
+    "name": "Site-Tuna-Ripado",
+    "url": "https://github.com/sandropeixoto/Site-Tuna-Ripado",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "O Site Ripper é uma ferramenta completa em Python para baixar e espelhar sites inteiros localmente — incluindo todas as páginas HTML, documentos PDF (mesmo quando servidos sem extensão .pdf na URL), folhas de estilo C...",
+    "effectiveDescription": "O Site Ripper é uma ferramenta completa em Python para baixar e espelhar sites inteiros localmente — incluindo todas as páginas HTML, documentos PDF (mesmo quando servidos sem extensão .pdf na URL), folhas de estilo C...",
+    "createdAt": "2026-12-15T21:53:57Z",
+    "updatedAt": "2026-12-15T21:55:09Z",
+    "pushedAt": "2026-12-15T21:55:00Z",
+    "category": "Sites Institucionais & Portais",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "size": 21810655,
+          "percentage": 98.9
+        },
+        {
+          "name": "CSS",
+          "size": 140608,
+          "percentage": 0.6
+        },
+        {
+          "name": "Python",
+          "size": 102157,
+          "percentage": 0.5
+        },
+        {
+          "name": "JavaScript",
+          "size": 2738,
+          "percentage": 0
+        },
+        {
+          "name": "Shell",
+          "size": 474,
+          "percentage": 0
+        }
+      ],
+      "frameworks": [],
+      "libraries": [],
+      "databases": [],
+      "cloud": [],
+      "tools": [],
+      "keyDependencies": [
+        "requests",
+        "urllib3",
+        "beautifulsoup4",
+        "lxml",
+        "rich",
+        "pytest"
+      ]
+    }
+  },
+  {
+    "name": "Site-Tuna-Arquivos",
+    "url": "https://github.com/sandropeixoto/Site-Tuna-Arquivos",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "",
+    "effectiveDescription": "",
+    "createdAt": "2026-12-15T21:53:35Z",
+    "updatedAt": "2026-12-15T21:53:37Z",
+    "pushedAt": "2026-12-15T21:53:40Z",
+    "category": "Sites Institucionais & Portais",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "N/A",
+      "languages": [],
+      "frameworks": [],
+      "libraries": [],
+      "databases": [],
+      "cloud": [],
+      "tools": [],
+      "keyDependencies": []
     }
   }
 ]
