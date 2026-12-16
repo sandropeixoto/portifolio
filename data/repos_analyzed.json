@@ -460,7 +460,7 @@
     "effectiveDescription": "Aplicação web imersiva e minimalista focada em produtividade pessoal, foco e bem-estar digital.",
     "createdAt": "2018-09-26T15:03:56Z",
     "updatedAt": "2026-11-06T23:56:55Z",
-    "pushedAt": "2026-12-16T03:20:29Z",
+    "pushedAt": "2026-12-16T21:13:28Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -468,12 +468,12 @@
       "languages": [
         {
           "name": "JavaScript",
-          "size": 5864693,
+          "size": 5896937,
           "percentage": 83.6
         },
         {
           "name": "TypeScript",
-          "size": 730174,
+          "size": 730998,
           "percentage": 10.4
         },
         {
@@ -484,7 +484,7 @@
         {
           "name": "Handlebars",
           "size": 66896,
-          "percentage": 1
+          "percentage": 0.9
         },
         {
           "name": "PLpgSQL",
@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-14T22:35:33Z",
+    "pushedAt": "2026-12-16T10:27:17Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-15T14:10:10Z",
+    "pushedAt": "2026-12-16T08:42:52Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,18 +6664,18 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 225638,
-          "percentage": 70.1
+          "size": 230405,
+          "percentage": 70.6
         },
         {
           "name": "JavaScript",
           "size": 81129,
-          "percentage": 25.2
+          "percentage": 24.8
         },
         {
           "name": "CSS",
           "size": 15008,
-          "percentage": 4.7
+          "percentage": 4.6
         }
       ],
       "frameworks": [],
@@ -7690,6 +7690,30 @@
     "updatedAt": "2026-12-15T21:53:37Z",
     "pushedAt": "2026-12-15T21:53:40Z",
     "category": "Sites Institucionais & Portais",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "N/A",
+      "languages": [],
+      "frameworks": [],
+      "libraries": [],
+      "databases": [],
+      "cloud": [],
+      "tools": [],
+      "keyDependencies": []
+    }
+  },
+  {
+    "name": "NanoConnect",
+    "url": "https://github.com/sandropeixoto/NanoConnect",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "Plataforma planejada para oferecer a empresas acesso gerenciado ao WhatsApp Business por meio de um servidor MCP. O produto pretende permitir que clientes e revendedores conectem seus próprios números autorizados a as...",
+    "effectiveDescription": "Plataforma planejada para oferecer a empresas acesso gerenciado ao WhatsApp Business por meio de um servidor MCP. O produto pretende permitir que clientes e revendedores conectem seus próprios números autorizados a as...",
+    "createdAt": "2026-12-16T11:03:18Z",
+    "updatedAt": "2026-12-16T11:03:20Z",
+    "pushedAt": "2026-12-16T11:27:47Z",
+    "category": "Comunicação, Automação & Bots",
     "analyzerVersion": 2,
     "techStack": {
       "primaryLanguage": "N/A",
