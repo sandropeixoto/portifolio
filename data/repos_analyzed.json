@@ -460,7 +460,7 @@
     "effectiveDescription": "Aplicação web imersiva e minimalista focada em produtividade pessoal, foco e bem-estar digital.",
     "createdAt": "2018-09-26T15:03:56Z",
     "updatedAt": "2026-11-06T23:56:55Z",
-    "pushedAt": "2026-12-17T01:55:44Z",
+    "pushedAt": "2026-12-17T11:21:17Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -473,7 +473,7 @@
         },
         {
           "name": "TypeScript",
-          "size": 731557,
+          "size": 732456,
           "percentage": 10.4
         },
         {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-16T21:14:34Z",
+    "pushedAt": "2026-12-17T06:07:21Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
