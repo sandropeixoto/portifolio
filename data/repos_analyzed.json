@@ -460,7 +460,7 @@
     "effectiveDescription": "Aplicação web imersiva e minimalista focada em produtividade pessoal, foco e bem-estar digital.",
     "createdAt": "2018-09-26T15:03:56Z",
     "updatedAt": "2026-11-06T23:56:55Z",
-    "pushedAt": "2026-12-17T11:21:17Z",
+    "pushedAt": "2026-12-17T21:04:13Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-17T06:07:21Z",
+    "pushedAt": "2026-12-17T13:27:26Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -7028,7 +7028,7 @@
     "effectiveDescription": "Conecta ADVB: projeto do formulário de benefícios e oportunidades entre empresas associadas",
     "createdAt": "2026-11-18T18:50:06Z",
     "updatedAt": "2026-11-18T19:01:18Z",
-    "pushedAt": "2026-12-15T23:13:50Z",
+    "pushedAt": "2026-12-17T15:09:17Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7036,7 +7036,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 239338,
+          "size": 241512,
           "percentage": 98.3
         },
         {
@@ -7147,7 +7147,7 @@
     "effectiveDescription": "Guia Turistico do Pará",
     "createdAt": "2026-11-19T15:27:12Z",
     "updatedAt": "2026-11-19T15:27:34Z",
-    "pushedAt": "2026-12-10T15:59:28Z",
+    "pushedAt": "2026-12-17T16:49:17Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7155,18 +7155,18 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 486585,
-          "percentage": 98.8
+          "size": 594199,
+          "percentage": 99
         },
         {
           "name": "CSS",
           "size": 3075,
-          "percentage": 0.6
+          "percentage": 0.5
         },
         {
           "name": "HTML",
           "size": 2758,
-          "percentage": 0.6
+          "percentage": 0.5
         }
       ],
       "frameworks": [
@@ -7724,6 +7724,58 @@
       "cloud": [],
       "tools": [],
       "keyDependencies": []
+    }
+  },
+  {
+    "name": "Nano-App-Hub",
+    "url": "https://github.com/sandropeixoto/Nano-App-Hub",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "Catálogo público e promoção cruzada dos aplicativos próprios da Nano. Domínio planejado: apphub.nano.net.br. Cada aplicativo mantém seu layout e consome somente JSON. Node.js 22+, npm e conta Cloudflare. npm install",
+    "effectiveDescription": "Catálogo público e promoção cruzada dos aplicativos próprios da Nano. Domínio planejado: apphub.nano.net.br. Cada aplicativo mantém seu layout e consome somente JSON. Node.js 22+, npm e conta Cloudflare. npm install",
+    "createdAt": "2026-12-17T13:59:39Z",
+    "updatedAt": "2026-12-17T14:04:41Z",
+    "pushedAt": "2026-12-17T14:14:38Z",
+    "category": "Aplicações Web & SaaS",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 16877,
+          "percentage": 98.5
+        },
+        {
+          "name": "HTML",
+          "size": 257,
+          "percentage": 1.5
+        }
+      ],
+      "frameworks": [
+        "React",
+        "Vite",
+        "Hono"
+      ],
+      "libraries": [],
+      "databases": [],
+      "cloud": [
+        "Cloudflare Workers"
+      ],
+      "tools": [],
+      "keyDependencies": [
+        "hono",
+        "jose",
+        "react",
+        "react-dom",
+        "zod",
+        "@cloudflare/workers-types",
+        "@vitejs/plugin-react",
+        "vite",
+        "vitest",
+        "wrangler"
+      ]
     }
   }
 ]
