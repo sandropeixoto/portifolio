@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-18T21:05:14Z",
+    "pushedAt": "2026-12-19T04:18:54Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1946,12 +1946,12 @@
         {
           "name": "JavaScript",
           "size": 5758754,
-          "percentage": 92.7
+          "percentage": 92
         },
         {
           "name": "TypeScript",
-          "size": 252173,
-          "percentage": 4.1
+          "size": 298740,
+          "percentage": 4.8
         },
         {
           "name": "Handlebars",
@@ -1960,8 +1960,8 @@
         },
         {
           "name": "CSS",
-          "size": 58013,
-          "percentage": 0.9
+          "size": 60262,
+          "percentage": 1
         },
         {
           "name": "PLpgSQL",
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-18T13:00:08Z",
+    "pushedAt": "2026-12-18T22:11:20Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,8 +6664,8 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 232482,
-          "percentage": 70.7
+          "size": 232579,
+          "percentage": 70.8
         },
         {
           "name": "JavaScript",
@@ -7739,11 +7739,11 @@
     "isPrivate": true,
     "isFork": false,
     "description": "",
-    "readmeSummary": "Catálogo público e promoção cruzada dos aplicativos próprios da Nano. Domínio planejado: apphub.nano.net.br. Cada aplicativo mantém seu layout e consome somente JSON. Node.js 22+, npm e conta Cloudflare. npm install",
-    "effectiveDescription": "Catálogo público e promoção cruzada dos aplicativos próprios da Nano. Domínio planejado: apphub.nano.net.br. Cada aplicativo mantém seu layout e consome somente JSON. Node.js 22+, npm e conta Cloudflare. npm install",
+    "readmeSummary": "Catálogo público e promoção cruzada dos aplicativos próprios da Nano. Cada aplicativo mantém seu layout e consome JSON da API v1. Requisitos Node.js 22+, npm e, para operações remotas, acesso à conta Cloudflare. Execu...",
+    "effectiveDescription": "Catálogo público e promoção cruzada dos aplicativos próprios da Nano. Cada aplicativo mantém seu layout e consome JSON da API v1. Requisitos Node.js 22+, npm e, para operações remotas, acesso à conta Cloudflare. Execu...",
     "createdAt": "2026-12-17T13:59:39Z",
     "updatedAt": "2026-12-17T14:04:41Z",
-    "pushedAt": "2026-12-17T14:14:38Z",
+    "pushedAt": "2026-12-19T03:02:18Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7751,13 +7751,13 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 16877,
-          "percentage": 98.5
+          "size": 22389,
+          "percentage": 98.9
         },
         {
           "name": "HTML",
           "size": 257,
-          "percentage": 1.5
+          "percentage": 1.1
         }
       ],
       "frameworks": [
@@ -7779,6 +7779,70 @@
         "zod",
         "@cloudflare/workers-types",
         "@vitejs/plugin-react",
+        "miniflare",
+        "vite",
+        "vitest",
+        "wrangler"
+      ]
+    }
+  },
+  {
+    "name": "ARCON-Certificados",
+    "url": "https://github.com/sandropeixoto/ARCON-Certificados",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "",
+    "readmeSummary": "Aplicação interna para consultar certificados e vistorias, cruzar nomes de transportadores e revisar a qualidade dos dados. A implementação inicial está disponível. A interpretação dos registros aguarda esclarecimento...",
+    "effectiveDescription": "Aplicação interna para consultar certificados e vistorias, cruzar nomes de transportadores e revisar a qualidade dos dados. A implementação inicial está disponível. A interpretação dos registros aguarda esclarecimento...",
+    "createdAt": "2026-12-18T22:59:53Z",
+    "updatedAt": "2026-12-18T23:00:08Z",
+    "pushedAt": "2026-12-18T23:00:03Z",
+    "category": "Aplicações Web & SaaS",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "size": 68830,
+          "percentage": 85.2
+        },
+        {
+          "name": "CSS",
+          "size": 11199,
+          "percentage": 13.9
+        },
+        {
+          "name": "JavaScript",
+          "size": 405,
+          "percentage": 0.5
+        },
+        {
+          "name": "HTML",
+          "size": 359,
+          "percentage": 0.4
+        }
+      ],
+      "frameworks": [
+        "React",
+        "Vite",
+        "Hono"
+      ],
+      "libraries": [],
+      "databases": [],
+      "cloud": [
+        "Cloudflare Workers"
+      ],
+      "tools": [],
+      "keyDependencies": [
+        "hono",
+        "jose",
+        "react",
+        "react-dom",
+        "xlsx",
+        "@cloudflare/workers-types",
+        "@vitejs/plugin-react",
+        "concurrently",
         "vite",
         "vitest",
         "wrangler"
