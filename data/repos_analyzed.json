@@ -460,7 +460,7 @@
     "effectiveDescription": "Aplicação web imersiva e minimalista focada em produtividade pessoal, foco e bem-estar digital.",
     "createdAt": "2018-09-26T15:03:56Z",
     "updatedAt": "2026-11-06T23:56:55Z",
-    "pushedAt": "2026-12-18T20:03:31Z",
+    "pushedAt": "2026-12-19T12:28:24Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-19T04:18:54Z",
+    "pushedAt": "2026-12-19T11:51:03Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-18T22:11:20Z",
+    "pushedAt": "2026-12-19T05:28:07Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,18 +6664,18 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 232579,
-          "percentage": 70.8
+          "size": 233902,
+          "percentage": 70.9
         },
         {
           "name": "JavaScript",
           "size": 81129,
-          "percentage": 24.7
+          "percentage": 24.6
         },
         {
           "name": "CSS",
           "size": 15008,
-          "percentage": 4.6
+          "percentage": 4.5
         }
       ],
       "frameworks": [],
