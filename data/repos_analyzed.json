@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-20T04:11:32Z",
+    "pushedAt": "2026-12-20T19:05:35Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1945,17 +1945,17 @@
       "languages": [
         {
           "name": "JavaScript",
-          "size": 5777385,
+          "size": 5787308,
           "percentage": 91.4
         },
         {
           "name": "TypeScript",
-          "size": 332338,
+          "size": 335871,
           "percentage": 5.3
         },
         {
           "name": "CSS",
-          "size": 65244,
+          "size": 65960,
           "percentage": 1
         },
         {
@@ -3217,7 +3217,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-15T22:33:40Z",
+    "pushedAt": "2026-12-20T15:22:02Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -3225,28 +3225,28 @@
       "languages": [
         {
           "name": "Dart",
-          "size": 149950,
-          "percentage": 88.3
+          "size": 172295,
+          "percentage": 89.6
         },
         {
           "name": "HTML",
           "size": 11930,
-          "percentage": 7
+          "percentage": 6.2
         },
         {
           "name": "Swift",
-          "size": 5013,
-          "percentage": 3
+          "size": 5130,
+          "percentage": 2.7
         },
         {
           "name": "Nix",
           "size": 1543,
-          "percentage": 0.9
+          "percentage": 0.8
         },
         {
           "name": "JavaScript",
           "size": 775,
-          "percentage": 0.5
+          "percentage": 0.4
         },
         {
           "name": "CSS",
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-20T05:18:08Z",
+    "pushedAt": "2026-12-20T12:37:11Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
