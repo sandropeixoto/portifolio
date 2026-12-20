@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-19T21:29:05Z",
+    "pushedAt": "2026-12-20T05:18:08Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,7 +6664,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 233945,
+          "size": 234026,
           "percentage": 70.9
         },
         {
