@@ -460,7 +460,7 @@
     "effectiveDescription": "Aplicação web imersiva e minimalista focada em produtividade pessoal, foco e bem-estar digital.",
     "createdAt": "2018-09-26T15:03:56Z",
     "updatedAt": "2026-11-06T23:56:55Z",
-    "pushedAt": "2026-12-19T21:24:49Z",
+    "pushedAt": "2026-12-20T03:02:44Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -468,18 +468,18 @@
       "languages": [
         {
           "name": "JavaScript",
-          "size": 5913714,
-          "percentage": 83.2
+          "size": 5940384,
+          "percentage": 82.8
         },
         {
           "name": "TypeScript",
-          "size": 767814,
-          "percentage": 10.8
+          "size": 807775,
+          "percentage": 11.3
         },
         {
           "name": "Python",
           "size": 275372,
-          "percentage": 3.9
+          "percentage": 3.8
         },
         {
           "name": "Handlebars",
@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-19T19:02:59Z",
+    "pushedAt": "2026-12-20T04:11:32Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1950,7 +1950,7 @@
         },
         {
           "name": "TypeScript",
-          "size": 332145,
+          "size": 332338,
           "percentage": 5.3
         },
         {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-19T12:31:25Z",
+    "pushedAt": "2026-12-19T21:29:05Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,7 +6664,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 233902,
+          "size": 233945,
           "percentage": 70.9
         },
         {
@@ -7743,7 +7743,7 @@
     "effectiveDescription": "Catálogo público e promoção cruzada dos aplicativos próprios da Nano. Cada aplicativo mantém seu layout e consome JSON da API v1. Requisitos Node.js 22+, npm e, para operações remotas, acesso à conta Cloudflare. Execu...",
     "createdAt": "2026-12-17T13:59:39Z",
     "updatedAt": "2026-12-17T14:04:41Z",
-    "pushedAt": "2026-12-19T03:02:18Z",
+    "pushedAt": "2026-12-19T21:46:39Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7751,13 +7751,18 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 22389,
-          "percentage": 98.9
+          "size": 40079,
+          "percentage": 72.7
+        },
+        {
+          "name": "CSS",
+          "size": 14537,
+          "percentage": 26.4
         },
         {
           "name": "HTML",
-          "size": 257,
-          "percentage": 1.1
+          "size": 493,
+          "percentage": 0.9
         }
       ],
       "frameworks": [
@@ -7765,7 +7770,9 @@
         "Vite",
         "Hono"
       ],
-      "libraries": [],
+      "libraries": [
+        "Lucide Icons"
+      ],
       "databases": [],
       "cloud": [
         "Cloudflare Workers"
@@ -7774,15 +7781,16 @@
       "keyDependencies": [
         "hono",
         "jose",
+        "lucide-react",
         "react",
         "react-dom",
+        "react-markdown",
         "zod",
         "@cloudflare/workers-types",
         "@vitejs/plugin-react",
         "miniflare",
         "vite",
-        "vitest",
-        "wrangler"
+        "vitest"
       ]
     }
   },
