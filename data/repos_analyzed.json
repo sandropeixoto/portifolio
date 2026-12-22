@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-21T15:47:13Z",
+    "pushedAt": "2026-12-22T00:48:08Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,13 +6664,13 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 234030,
-          "percentage": 70.9
+          "size": 235222,
+          "percentage": 71
         },
         {
           "name": "JavaScript",
           "size": 81129,
-          "percentage": 24.6
+          "percentage": 24.5
         },
         {
           "name": "CSS",
@@ -7337,7 +7337,7 @@
     "effectiveDescription": "App de Mobilidade Elética",
     "createdAt": "2026-11-30T20:05:07Z",
     "updatedAt": "2026-11-30T20:05:36Z",
-    "pushedAt": "2026-12-21T16:51:32Z",
+    "pushedAt": "2026-12-22T12:26:39Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7345,24 +7345,30 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 716680,
-          "percentage": 98.8
+          "size": 914166,
+          "percentage": 99
         },
         {
           "name": "CSS",
-          "size": 7349,
-          "percentage": 1
+          "size": 7792,
+          "percentage": 0.8
         },
         {
           "name": "HTML",
-          "size": 1578,
+          "size": 1632,
           "percentage": 0.2
+        },
+        {
+          "name": "JavaScript",
+          "size": 202,
+          "percentage": 0
         }
       ],
       "frameworks": [
         "React",
         "Vite",
-        "Express"
+        "Express",
+        "Hono"
       ],
       "libraries": [
         "Tailwind CSS",
@@ -7371,24 +7377,25 @@
       ],
       "databases": [],
       "cloud": [
-        "Firebase"
+        "Firebase",
+        "Cloudflare Workers"
       ],
       "tools": [
         "Google Gemini AI"
       ],
       "keyDependencies": [
+        "@firebase/eslint-plugin-security-rules",
         "@google/genai",
         "@tailwindcss/vite",
         "@vitejs/plugin-react",
         "dotenv",
         "express",
         "firebase",
+        "hono",
+        "leaflet",
         "lucide-react",
         "motion",
-        "react",
-        "react-dom",
-        "react-markdown",
-        "react-router-dom"
+        "react"
       ]
     }
   },
@@ -7804,7 +7811,7 @@
     "effectiveDescription": "Aplicação interna para consultar certificados e vistorias, cruzar nomes de transportadores e revisar a qualidade dos dados. A implementação inicial está disponível. A interpretação dos registros aguarda esclarecimento...",
     "createdAt": "2026-12-18T22:59:53Z",
     "updatedAt": "2026-12-18T23:00:08Z",
-    "pushedAt": "2026-12-22T00:08:47Z",
+    "pushedAt": "2026-12-22T13:06:46Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
