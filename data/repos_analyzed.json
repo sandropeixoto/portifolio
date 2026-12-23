@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-20T19:05:35Z",
+    "pushedAt": "2026-12-23T23:03:36Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -3217,7 +3217,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-21T19:56:05Z",
+    "pushedAt": "2026-12-23T23:13:38Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-23T06:15:57Z",
+    "pushedAt": "2026-12-23T14:01:38Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6696,7 +6696,7 @@
     "effectiveDescription": "PDV e Estoque Comercial",
     "createdAt": "2026-08-10T20:04:07Z",
     "updatedAt": "2026-11-06T22:52:22Z",
-    "pushedAt": "2026-11-06T21:50:00Z",
+    "pushedAt": "2026-12-23T16:08:10Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -6704,18 +6704,18 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 522086,
-          "percentage": 99.7
-        },
-        {
-          "name": "CSS",
-          "size": 759,
-          "percentage": 0.1
+          "size": 708711,
+          "percentage": 97.8
         },
         {
           "name": "HTML",
-          "size": 711,
-          "percentage": 0.1
+          "size": 12554,
+          "percentage": 1.7
+        },
+        {
+          "name": "CSS",
+          "size": 3576,
+          "percentage": 0.5
         }
       ],
       "frameworks": [
@@ -6738,6 +6738,9 @@
         "Google Gemini AI"
       ],
       "keyDependencies": [
+        "@capacitor/cli",
+        "@capacitor/core",
+        "@capacitor/haptics",
         "@google/genai",
         "@tailwindcss/vite",
         "@vitejs/plugin-react",
@@ -6746,10 +6749,7 @@
         "firebase",
         "hono",
         "lucide-react",
-        "motion",
-        "react",
-        "react-dom",
-        "recharts"
+        "motion"
       ]
     }
   },
@@ -7337,7 +7337,7 @@
     "effectiveDescription": "App de Mobilidade Elética",
     "createdAt": "2026-11-30T20:05:07Z",
     "updatedAt": "2026-11-30T20:05:36Z",
-    "pushedAt": "2026-12-22T22:20:14Z",
+    "pushedAt": "2026-12-23T23:05:52Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7345,7 +7345,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 1122890,
+          "size": 1140574,
           "percentage": 99.2
         },
         {
