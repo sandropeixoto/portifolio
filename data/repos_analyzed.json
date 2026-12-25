@@ -3217,7 +3217,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-23T23:13:38Z",
+    "pushedAt": "2026-12-25T17:48:32Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-24T18:56:23Z",
+    "pushedAt": "2026-12-25T06:26:48Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6696,7 +6696,7 @@
     "effectiveDescription": "PDV e Estoque Comercial",
     "createdAt": "2026-08-10T20:04:07Z",
     "updatedAt": "2026-11-06T22:52:22Z",
-    "pushedAt": "2026-12-23T16:08:10Z",
+    "pushedAt": "2026-12-25T15:48:00Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -6704,18 +6704,23 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 708711,
-          "percentage": 97.8
+          "size": 738555,
+          "percentage": 92.9
         },
         {
           "name": "HTML",
-          "size": 12554,
-          "percentage": 1.7
+          "size": 47265,
+          "percentage": 5.9
         },
         {
           "name": "CSS",
-          "size": 3576,
-          "percentage": 0.5
+          "size": 7269,
+          "percentage": 0.9
+        },
+        {
+          "name": "Java",
+          "size": 1516,
+          "percentage": 0.2
         }
       ],
       "frameworks": [
@@ -6738,6 +6743,7 @@
         "Google Gemini AI"
       ],
       "keyDependencies": [
+        "@capacitor/android",
         "@capacitor/cli",
         "@capacitor/core",
         "@capacitor/haptics",
@@ -6748,8 +6754,7 @@
         "express",
         "firebase",
         "hono",
-        "lucide-react",
-        "motion"
+        "lucide-react"
       ]
     }
   },
