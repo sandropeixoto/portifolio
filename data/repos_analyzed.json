@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-25T19:13:36Z",
+    "pushedAt": "2026-12-26T13:11:20Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-25T18:50:15Z",
+    "pushedAt": "2026-12-26T06:13:17Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,7 +6664,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 235394,
+          "size": 235511,
           "percentage": 71
         },
         {
@@ -6696,7 +6696,7 @@
     "effectiveDescription": "PDV e Estoque Comercial",
     "createdAt": "2026-08-10T20:04:07Z",
     "updatedAt": "2026-11-06T22:52:22Z",
-    "pushedAt": "2026-12-25T23:20:47Z",
+    "pushedAt": "2026-12-26T13:18:50Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7342,7 +7342,7 @@
     "effectiveDescription": "App de Mobilidade Elética",
     "createdAt": "2026-11-30T20:05:07Z",
     "updatedAt": "2026-11-30T20:05:36Z",
-    "pushedAt": "2026-12-25T23:23:45Z",
+    "pushedAt": "2026-12-26T13:17:27Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
