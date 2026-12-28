@@ -1937,7 +1937,7 @@
     "effectiveDescription": "Plataforma web mobile-first para gestão financeira ágil e conciliação de recebimentos em nuvem.",
     "createdAt": "2026-03-13T14:56:33Z",
     "updatedAt": "2026-11-06T23:56:53Z",
-    "pushedAt": "2026-12-27T13:29:02Z",
+    "pushedAt": "2026-12-28T01:34:49Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -1945,18 +1945,18 @@
       "languages": [
         {
           "name": "JavaScript",
-          "size": 5787326,
-          "percentage": 90.9
+          "size": 5803287,
+          "percentage": 90.8
         },
         {
           "name": "TypeScript",
-          "size": 363880,
+          "size": 366757,
           "percentage": 5.7
         },
         {
           "name": "CSS",
-          "size": 72725,
-          "percentage": 1.1
+          "size": 74312,
+          "percentage": 1.2
         },
         {
           "name": "Handlebars",
@@ -3217,7 +3217,7 @@
     "effectiveDescription": "Gestão inteligente de cartões de crédito com foco em melhor dia de compra e alertas de vencimento.",
     "createdAt": "2026-02-11T00:45:46Z",
     "updatedAt": "2026-11-26T10:29:25Z",
-    "pushedAt": "2026-12-25T19:15:59Z",
+    "pushedAt": "2026-12-28T00:11:03Z",
     "category": "Mobile & Multiplataforma",
     "analyzerVersion": 2,
     "techStack": {
@@ -3226,32 +3226,32 @@
         {
           "name": "Dart",
           "size": 176692,
-          "percentage": 89.9
+          "percentage": 83
+        },
+        {
+          "name": "JavaScript",
+          "size": 16992,
+          "percentage": 8
         },
         {
           "name": "HTML",
           "size": 11930,
-          "percentage": 6.1
+          "percentage": 5.6
         },
         {
           "name": "Swift",
           "size": 5130,
-          "percentage": 2.6
+          "percentage": 2.4
         },
         {
           "name": "Nix",
           "size": 1543,
-          "percentage": 0.8
-        },
-        {
-          "name": "JavaScript",
-          "size": 775,
-          "percentage": 0.4
+          "percentage": 0.7
         },
         {
           "name": "CSS",
           "size": 527,
-          "percentage": 0.3
+          "percentage": 0.2
         }
       ],
       "frameworks": [
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-27T13:37:56Z",
+    "pushedAt": "2026-12-27T22:27:54Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,7 +6664,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 235562,
+          "size": 235564,
           "percentage": 71
         },
         {
@@ -6696,7 +6696,7 @@
     "effectiveDescription": "PDV e Estoque Comercial",
     "createdAt": "2026-08-10T20:04:07Z",
     "updatedAt": "2026-11-06T22:52:22Z",
-    "pushedAt": "2026-12-27T20:16:34Z",
+    "pushedAt": "2026-12-28T01:21:34Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7347,7 +7347,7 @@
     "effectiveDescription": "App de Mobilidade Elética",
     "createdAt": "2026-11-30T20:05:07Z",
     "updatedAt": "2026-11-30T20:05:36Z",
-    "pushedAt": "2026-12-27T20:26:16Z",
+    "pushedAt": "2026-12-28T00:54:24Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
