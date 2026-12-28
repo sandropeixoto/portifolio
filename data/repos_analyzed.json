@@ -689,7 +689,7 @@
     "effectiveDescription": "Este sistema foi desenvolvido para organizações que necessitam de uma solução modular, segura e integrada ao Portal GestorGov, com funcionalidades completas de gestão contratual, rastreamento de cronogramas de pagamento e controle de acesso baseado em papéis (RBAC).",
     "createdAt": "2026-03-16T14:51:08Z",
     "updatedAt": "2026-11-09T17:32:03Z",
-    "pushedAt": "2026-12-15T22:34:56Z",
+    "pushedAt": "2026-12-28T10:15:52Z",
     "category": "Sistemas de Gestão & Governança",
     "analyzerVersion": 2,
     "techStack": {
@@ -698,12 +698,12 @@
         {
           "name": "JavaScript",
           "size": 5785715,
-          "percentage": 80.7
+          "percentage": 80.5
         },
         {
           "name": "PHP",
-          "size": 1209178,
-          "percentage": 16.9
+          "size": 1222496,
+          "percentage": 17
         },
         {
           "name": "Handlebars",
@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-27T22:27:54Z",
+    "pushedAt": "2026-12-28T06:57:06Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6664,7 +6664,7 @@
       "languages": [
         {
           "name": "HTML",
-          "size": 235564,
+          "size": 235562,
           "percentage": 71
         },
         {
