@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2026-12-29T20:09:30Z",
+    "pushedAt": "2026-12-30T06:49:31Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6696,7 +6696,7 @@
     "effectiveDescription": "PDV e Estoque Comercial",
     "createdAt": "2026-08-10T20:04:07Z",
     "updatedAt": "2026-11-06T22:52:22Z",
-    "pushedAt": "2026-12-28T01:21:34Z",
+    "pushedAt": "2026-12-30T12:06:25Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7162,7 +7162,7 @@
     "effectiveDescription": "Guia Turistico do Pará",
     "createdAt": "2026-11-19T15:27:12Z",
     "updatedAt": "2026-11-19T15:27:34Z",
-    "pushedAt": "2026-12-18T13:27:10Z",
+    "pushedAt": "2026-12-30T13:19:26Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7170,7 +7170,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 590174,
+          "size": 593918,
           "percentage": 99
         },
         {
