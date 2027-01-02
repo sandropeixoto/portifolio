@@ -6656,7 +6656,7 @@
     "effectiveDescription": "Mapa mental e portfólio de repositórios do ecossistema GitHub - Sandro Peixoto",
     "createdAt": "2026-09-30T13:02:28Z",
     "updatedAt": "2026-11-12T15:46:40Z",
-    "pushedAt": "2027-01-01T20:03:15Z",
+    "pushedAt": "2027-01-02T06:46:05Z",
     "category": "Outros Projetos",
     "analyzerVersion": 2,
     "techStack": {
@@ -6696,7 +6696,7 @@
     "effectiveDescription": "PDV e Estoque Comercial",
     "createdAt": "2026-08-10T20:04:07Z",
     "updatedAt": "2026-11-06T22:52:22Z",
-    "pushedAt": "2026-12-31T21:38:44Z",
+    "pushedAt": "2027-01-02T15:24:29Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -6704,28 +6704,28 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 877455,
-          "percentage": 92.8
+          "size": 906056,
+          "percentage": 91.8
         },
         {
           "name": "HTML",
-          "size": 47266,
-          "percentage": 5
+          "size": 35944,
+          "percentage": 3.6
         },
         {
           "name": "Java",
-          "size": 10608,
-          "percentage": 1.1
+          "size": 19727,
+          "percentage": 2
+        },
+        {
+          "name": "Swift",
+          "size": 17710,
+          "percentage": 1.8
         },
         {
           "name": "CSS",
           "size": 7269,
-          "percentage": 0.8
-        },
-        {
-          "name": "Swift",
-          "size": 2955,
-          "percentage": 0.3
+          "percentage": 0.7
         }
       ],
       "frameworks": [
@@ -7162,7 +7162,7 @@
     "effectiveDescription": "Guia Turistico do Pará",
     "createdAt": "2026-11-19T15:27:12Z",
     "updatedAt": "2026-11-19T15:27:34Z",
-    "pushedAt": "2026-12-30T13:19:26Z",
+    "pushedAt": "2027-01-02T13:57:31Z",
     "category": "Aplicações Web & SaaS",
     "analyzerVersion": 2,
     "techStack": {
@@ -7170,7 +7170,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "size": 593918,
+          "size": 615742,
           "percentage": 99
         },
         {
@@ -7934,6 +7934,30 @@
         "uvicorn",
         "websockets"
       ]
+    }
+  },
+  {
+    "name": "Nano-Invite",
+    "url": "https://github.com/sandropeixoto/Nano-Invite",
+    "isPrivate": true,
+    "isFork": false,
+    "description": "SaaS multi-tenant de convites digitais e RSVP — planejamento e documentação",
+    "readmeSummary": "Plataforma SaaS multi-tenant de convites digitais e gestão de confirmações (RSVP). Acesso por link, sem instalação ou cadastro do convidado, com suporte a grupos familiares, acompanhantes e confirmação assistida. Fase...",
+    "effectiveDescription": "SaaS multi-tenant de convites digitais e RSVP — planejamento e documentação",
+    "createdAt": "2027-01-02T13:55:30Z",
+    "updatedAt": "2027-01-02T13:55:32Z",
+    "pushedAt": "2027-01-02T15:19:02Z",
+    "category": "Outros Projetos",
+    "analyzerVersion": 2,
+    "techStack": {
+      "primaryLanguage": "N/A",
+      "languages": [],
+      "frameworks": [],
+      "libraries": [],
+      "databases": [],
+      "cloud": [],
+      "tools": [],
+      "keyDependencies": []
     }
   }
 ]
